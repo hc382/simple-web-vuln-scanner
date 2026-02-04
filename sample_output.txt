@@ -1,0 +1,19 @@
+=== Simple Web Vulnerability Scanner ===
+Target: https://example.com
+
+== Port Check ==
+[OK]   Port 80 reachable
+[OK]   Port 443 reachable
+
+== HTTP Header Check ==
+[WARN] Content-Security-Policy missing
+[WARN] Strict-Transport-Security missing
+[WARN] X-Frame-Options missing
+[WARN] X-Content-Type-Options missing
+[WARN] Referrer-Policy missing
+[WARN] Permissions-Policy missing
+
+== Reflection Indicator Check ==
+[OK]   No reflection detected
+
+Scan completed.
